@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="Screenshot from 2025-08-19 11-57-54" src="https://github.com/user-attachments/assets/caef4c60-dc2d-461e-b2a8-a77d008c0d07" /># Cloud Data Warehouse Modernization
+# Cloud Data Warehouse Modernization
 
 A modern ETL pipeline built with Docker, PostgreSQL, Apache Airflow, and Python.
 
