@@ -1,0 +1,7 @@
+product,total_orders,total_quantity,total_revenue,avg_unit_price,report_date
+Keyboard,6,17,1359.83,79.99,2025-08-19
+Unknown Product,1,6,899.94,149.99,2025-08-19
+Monitor,6,13,3899.87,299.99,2025-08-19
+Mouse,6,45,1349.55,29.99,2025-08-19
+Laptop,5,9,8999.91,999.99,2025-08-19
+Headphones,5,15,2249.85,149.99,2025-08-19
