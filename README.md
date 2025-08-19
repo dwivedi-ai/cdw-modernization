@@ -1,4 +1,4 @@
-# Cloud Data Warehouse Modernization
+<img width="1920" height="1080" alt="Screenshot from 2025-08-19 11-57-54" src="https://github.com/user-attachments/assets/caef4c60-dc2d-461e-b2a8-a77d008c0d07" /># Cloud Data Warehouse Modernization
 
 A modern ETL pipeline built with Docker, PostgreSQL, Apache Airflow, and Python.
 
@@ -87,3 +87,19 @@ docker compose down -v
 - **Apache Airflow** - Workflow orchestration
 - **Python/Pandas** - Data processing
 - **Adminer** - Database management
+
+## Screenshots from the Output
+
+<img width="1920" height="1080" alt="Screenshot from 2025-08-19 11-57-43" src="https://github.com/user-attachments/assets/32638386-1600-43cd-aaf6-c00cbf34f052" />
+<img width="1920" height="1080" alt="Screenshot from 2025-08-19 11-57-54" src="https://github.com/user-attachments/assets/a1e71e38-7117-4bd4-a2a3-6aff6eef803e" />
+<img width="1920" height="1080" alt="Screenshot from 2025-08-19 11-58-17" src="https://github.com/user-attachments/assets/3b4dabf1-9932-49f5-8615-801a6c861e2e" />
+<img width="1920" height="1080" alt="Screenshot from 2025-08-19 12-03-27" src="https://github.com/user-attachments/assets/7a00cf49-f0c2-4001-be79-10d16ca46bd4" />
+<img width="1920" height="1080" alt="Screenshot from 2025-08-19 12-03-37" src="https://github.com/user-attachments/assets/0fe3585d-9253-4b3a-9762-d515ccbdec16" />
+<img width="1920" height="1080" alt="Screenshot from 2025-08-19 12-03-47" src="https://github.com/user-attachments/assets/58a8c301-83f3-4678-ad98-1d9159a20f95" />
+
+## Dashboards
+
+<img width="1068" height="794" alt="Screenshot 2025-08-19 135450" src="https://github.com/user-attachments/assets/ffd323a1-7421-4709-b03f-a143991007c6" />
+<img width="1060" height="788" alt="Screenshot 2025-08-19 135503" src="https://github.com/user-attachments/assets/4ae78fda-d2b4-469c-9344-7f4adc28f532" />
+<img width="1067" height="778" alt="Screenshot 2025-08-19 135514" src="https://github.com/user-attachments/assets/b0449eab-fb30-42c3-b919-c77ae883a775" />
+
